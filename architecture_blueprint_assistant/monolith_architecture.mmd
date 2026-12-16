@@ -1,0 +1,25 @@
+
+graph TD
+    A[Web / Mobile Frontend] --> B[Monolithic Backend Application]
+
+    B --> C[Authentication Module]
+    B --> D[User Profile Module]
+    B --> E[Ride Management Module]
+    B --> F[Ride Matching Module]
+    B --> G[Booking Management Module]
+    B --> H[Payment Module]
+    B --> I[Notification Module]
+    B --> J[Review and Rating Module]
+
+    C --> K[(Central Database)]
+    D --> K
+    E --> K
+    F --> K
+    G --> K
+    H --> K
+    I --> K
+    J --> K
+
+    B --> L[External Maps API]
+    B --> M[External Payment Gateway]
+    B --> N[Email / Push Notification Provider]
