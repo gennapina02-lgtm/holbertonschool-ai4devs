@@ -1,0 +1,108 @@
+
+# AI Assistant Configuration
+# Project: IDE Workflow Integration
+
+project:
+  name: ide_workflow_integration
+  ai_assistant: GitHub Copilot
+  ide: Visual Studio Code
+
+general:
+  enabled: true
+  follow_project_conventions: true
+  explain_complex_code: true
+  suggest_tests: true
+  review_generated_code: true
+
+languages:
+  python:
+    enabled: true
+    style_guide: "black"
+    type_hints: true
+    docstrings: true
+    linting: "ruff"
+    testing: "pytest"
+    rules:
+      - "Follow PEP 8 conventions"
+      - "Use descriptive variable names"
+      - "Handle exceptions appropriately"
+      - "Write unit tests for important functions"
+
+  javascript:
+    enabled: true
+    style_guide: "airbnb"
+    semicolons: true
+    prefer_const: true
+    linting: "eslint"
+    testing: "jest"
+    rules:
+      - "Use const and let instead of var"
+      - "Use async/await for asynchronous operations"
+      - "Include appropriate error handling"
+      - "Avoid duplicated code"
+
+  json:
+    enabled: true
+    indentation: 2
+    double_quotes: true
+    trailing_commas: false
+
+  yaml:
+    enabled: true
+    indentation: 2
+    tabs: false
+    validate_syntax: true
+
+workflows:
+  code_review:
+    enabled: true
+    description: "Review code for quality and potential problems"
+    focus_areas:
+      - security
+      - performance
+      - readability
+      - maintainability
+      - error_handling
+    output:
+      include_issues: true
+      include_suggestions: true
+      include_severity: true
+
+  documentation_generator:
+    enabled: true
+    description: "Generate technical documentation"
+    output_format: markdown
+    include:
+      - function_descriptions
+      - parameters
+      - return_values
+      - usage_examples
+      - api_documentation
+
+  unit_test_generator:
+    enabled: true
+    framework:
+      python: pytest
+      javascript: jest
+    include:
+      - normal_cases
+      - edge_cases
+      - invalid_inputs
+      - error_handling
+
+security:
+  protect_secrets: true
+  avoid_hardcoded_credentials: true
+  review_authentication_code: true
+  require_human_review: true
+
+quality:
+  require_readable_code: true
+  detect_duplicate_code: true
+  suggest_refactoring: true
+  validate_input: true
+
+output:
+  explain_changes: true
+  provide_code_examples: true
+  include_test_suggestions: true
