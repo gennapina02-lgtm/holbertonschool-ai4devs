@@ -1,19 +1,14 @@
 Codebase Overview – Legacy WordPress
 1. Project Overview
-
 Project: WordPress
-
 Type: Open-source Content Management System (CMS)
-
 Primary Language: PHP
-
 Repository: https://github.com/WordPress/wordpress-develop
-
 Official Website: https://wordpress.org/
 
 WordPress is an open-source content management system originally developed to simplify website creation and publishing. It has evolved into a large software platform supporting themes, plugins, user management, and content publishing.
 
-It is selected as the legacy codebase for this project because of its long development history, extensive codebase, backward compatibility requirements, and large ecosystem of third-party dependencies.
+It is selected as the legacy codebase because of its long development history, extensive codebase, backward compatibility requirements, and large ecosystem of third-party dependencies.
 
 2. Age of Project
 Initial release: May 27, 2003.
@@ -23,31 +18,27 @@ Current purpose: Website and application content management.
 
 WordPress has undergone continuous development while maintaining compatibility with many older themes and plugins.
 
-This long development history makes it a useful example for understanding legacy software maintenance.
-
 3. Codebase Size (LOC)
 Primary language: PHP.
 Additional technologies: JavaScript, CSS, HTML, and SQL.
 Codebase size: Large, with tens of thousands of source files across the broader development repository.
 
-LOC measurement: An exact current Lines of Code count has not been independently measured for this assessment.
+The exact Lines of Code (LOC) have not yet been measured. The following commands can be used to obtain actual measurements.
 
-For a reproducible measurement, use:
-
+Clone the repository
 bash
 git clone https://github.com/WordPress/wordpress-develop.git
 cd wordpress-develop
 
-
-Install cloc and run:
-
+Install and run cloc
 bash
+sudo apt install cloc
 cloc . --exclude-dir=node_modules,vendor
 
 
-This command provides a breakdown of source lines by programming language.
+The command reports the number of source lines by programming language.
 
-Record the resulting PHP, JavaScript, CSS, and other language totals here after running the measurement.
+LOC measurement status: Pending execution. Actual results should be recorded after running the command.
 
 4. Main Dependencies
 
@@ -67,58 +58,58 @@ npm	JavaScript package management
 
 WordPress uses a modular architecture composed of several important components.
 
-Core
+5.1 Core
 
 Responsible for the main functionality of the platform, including content management, users, permissions, and administration.
 
-Themes
+5.2 Themes
 
 Control the visual presentation and layout of websites.
 
-Plugins
+5.3 Plugins
 
 Extend the platform with additional functionality without requiring modifications to the core application.
 
-Database
+5.4 Database
 
 Stores posts, pages, user information, settings, and other application data.
 
-REST API
+5.5 REST API
 
 Provides endpoints for interacting with WordPress resources through HTTP requests.
 
 6. Known Issues and Pain Points
-1. Legacy Code and Backward Compatibility
+6.1 Legacy Code and Backward Compatibility
 
 WordPress maintains compatibility with older themes and plugins.
 
 Impact: Modernizing existing functionality can be difficult because changes may affect older integrations.
 
-2. Technical Debt
+6.2 Technical Debt
 
 Some older components use patterns and conventions inherited from earlier versions.
 
 Impact: Developers may need additional time to understand and maintain existing code.
 
-3. Plugin Compatibility
+6.3 Plugin Compatibility
 
 Third-party plugins may use different coding standards and dependency versions.
 
 Impact: Updates can introduce compatibility problems or unexpected behavior.
 
-4. Security Risks
+6.4 Security Risks
 
 Poorly maintained plugins and themes can introduce vulnerabilities.
 
 Impact: Security updates, input validation, and permission checks require careful attention.
 
-5. Testing Complexity
+6.5 Testing Complexity
 
 The extensive ecosystem of themes, plugins, and integrations makes comprehensive testing challenging.
 
 Impact: Changes can produce unexpected regressions in different environments.
 
-6. Performance Issues
+6.6 Performance Issues
 
 Large websites may experience performance problems caused by inefficient database queries, excessive plugins, or poorly optimized themes.
 
@@ -143,7 +134,7 @@ AI-generated recommendations should be reviewed and tested before implementation
 
 The selected legacy codebase provides a practical foundation for studying software maintenance and modernization.
 
-The overview establishes:
+This overview establishes:
 
 The historical background of the project.
 Its primary programming languages.
